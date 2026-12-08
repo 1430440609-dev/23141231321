@@ -1,0 +1,139 @@
+{
+  "methodology": "公开网页报价快照/报道，非完整历史数据库。价格单位人民币；促销/标题起价与到手价不等。",
+  "observed_at": "2026-12-08",
+  "observations": [
+    {
+      "date": "2026-12-08",
+      "model": "RTX 5090D V2",
+      "platform": "淘宝/天猫",
+      "price": 14629,
+      "kind": "商品展示价",
+      "source": "https://rmperday.com/deals?category=gpu&page=1",
+      "note": "商品标题包含多规格型号，SKU未核验，低价异常需复核"
+    },
+    {
+      "date": "2026-12-08",
+      "model": "RTX 5090D V2",
+      "platform": "淘宝/天猫",
+      "price": 43999,
+      "kind": "商品展示价",
+      "source": "https://rmperday.com/deals?category=gpu&page=1"
+    },
+    {
+      "date": "2026-12-08",
+      "model": "RTX 5090D V2",
+      "platform": "淘宝/天猫",
+      "price": 47999,
+      "kind": "商品展示价",
+      "source": "https://rmperday.com/deals?category=gpu&page=1"
+    },
+    {
+      "date": "2026-12-08",
+      "model": "RTX 5070 Ti",
+      "platform": "淘宝/天猫",
+      "price": 12999,
+      "kind": "商品展示价",
+      "source": "https://rmperday.com/deals?category=gpu&page=1",
+      "note": "华硕海外版"
+    },
+    {
+      "date": "2026-12-08",
+      "model": "RTX 5070",
+      "platform": "淘宝/天猫",
+      "price": 7325,
+      "kind": "商品展示价",
+      "source": "https://rmperday.com/deals?category=gpu",
+      "note": "索泰 12GB"
+    },
+    {
+      "date": "2026-12-08",
+      "model": "RTX 5070",
+      "platform": "淘宝/天猫",
+      "price": 7675,
+      "kind": "商品展示价",
+      "source": "https://rmperday.com/deals?category=gpu",
+      "note": "七彩虹 12GB"
+    },
+    {
+      "date": "2026-12-08",
+      "model": "RTX 5060 Ti",
+      "platform": "淘宝/天猫",
+      "price": 6623,
+      "kind": "商品展示价",
+      "source": "https://rmperday.com/deals?category=gpu",
+      "note": "索泰 16GB"
+    },
+    {
+      "date": "2026-12-08",
+      "model": "RTX 5090D V2",
+      "platform": "京东",
+      "price": 31599,
+      "kind": "搜索卡片价",
+      "source": "https://item.jd.com/product/DuAo0uaqMmlCg-3dVnNYUQ.html",
+      "note": "七彩虹白火神 OC 24GB，聚合搜索卡片，未登录核验详情"
+    },
+    {
+      "date": "2026-12-08",
+      "model": "RTX 5090D V2",
+      "platform": "京东",
+      "price": 29599,
+      "kind": "搜索卡片价",
+      "source": "https://item.jd.com/product/DuAo0uaqMmlCg-3dVnNYUQ.html",
+      "note": "技嘉魔鹰 24GB"
+    },
+    {
+      "date": "2026-12-08",
+      "model": "RTX 5080",
+      "platform": "京东",
+      "price": 13199,
+      "kind": "搜索卡片价",
+      "source": "https://item.jd.com/product/DuAo0uaqMmlCg-3dVnNYUQ.html",
+      "note": "耕升炫光 OC 16GB"
+    },
+    {
+      "date": "2026-12-08",
+      "model": "RTX 5090D V2",
+      "platform": "拼多多",
+      "price": 30994,
+      "kind": "媒体报道报价",
+      "source": "https://www.sohu.com/a/1099491688_163726",
+      "note": "媒体汇总报道，非平台直连"
+    },
+    {
+      "date": "2026-06",
+      "model": "RTX 5090D V2",
+      "platform": "京东",
+      "price": 20199,
+      "kind": "报道成交价",
+      "source": "https://inf.news/zh-hans/digital/03699e92a3de79477636bbe0111e71f7.html",
+      "note": "报道称2026年6月实际成交，具体SKU/订单凭证不可见"
+    },
+    {
+      "date": "2026-10",
+      "model": "RTX 5070 Ti",
+      "platform": "京东",
+      "price": 11998,
+      "kind": "商品标价",
+      "source": "https://gputally.com/zh/p/rtx-5070-ti",
+      "note": "华硕 PRIME，页面称检查日期2026-10-20，记录现已过期"
+    },
+    {
+      "date": "2026-10",
+      "model": "RTX 5090D V2",
+      "platform": "京东",
+      "price": 33499,
+      "kind": "搜索卡片价",
+      "source": "https://gputally.com/zh/p/rtx-5090/cn",
+      "note": "技嘉 24GB，页面记录2026-10-12，非当前价"
+    },
+    {
+      "date": "2026-11",
+      "model": "RTX 5070 Ti",
+      "platform": "京东",
+      "price": 7199,
+      "kind": "商品报价",
+      "source": "https://detail.zol.com.cn/vga/6000_s11069_s2465/cheap_pic.html",
+      "note": "中关村在线搜索摘要，版本未完全核验"
+    }
+  ]
+}
