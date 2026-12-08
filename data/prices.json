@@ -1,5 +1,122 @@
 {
-  "updated_at": null,
-  "models": {},
+  "updated_at": "2026-12-08T00:00:00Z",
+  "models": {
+    "RTX 5090": {
+      "stores": {
+        "京东": {
+          "price": 30599,
+          "url": "https://item.jd.com/product/GsekOVGr_8lQ1o--98KVkw.html",
+          "source": "搜索卡片价"
+        },
+        "淘宝": {
+          "price": 43999,
+          "url": "https://rmperday.com/deals?category=gpu&page=1",
+          "source": "淘宝展示价"
+        }
+      },
+      "source": "公开网页报价，未核验到手价",
+      "updated_at": "2026-12-08T00:00:00Z",
+      "previous_low": 30599
+    },
+    "RTX 5080": {
+      "stores": {
+        "京东": {
+          "price": 13199,
+          "url": "https://item.jd.com/product/DuAo0uaqMmlCg-3dVnNYUQ.html",
+          "source": "搜索卡片价"
+        },
+        "淘宝": {
+          "price": 13999,
+          "url": "https://item.jd.com/product/DuAo0uaqMmlCg-3dVnNYUQ.html",
+          "source": "搜索摘要报价"
+        }
+      },
+      "source": "公开网页报价，未核验到手价",
+      "updated_at": "2026-12-08T00:00:00Z",
+      "previous_low": 13199
+    },
+    "RTX 5070 Ti": {
+      "stores": {
+        "京东": {
+          "price": 8299,
+          "url": "https://detail.zol.com.cn/vga/6000_s11069_s2465/cheap_pic.html",
+          "source": "中关村在线在售报价"
+        },
+        "淘宝": {
+          "price": 9998,
+          "url": "https://rmperday.com/deals?category=gpu",
+          "source": "淘宝展示价"
+        }
+      },
+      "source": "公开网页报价，型号版本不完全统一",
+      "updated_at": "2026-12-08T00:00:00Z",
+      "previous_low": 8299
+    },
+    "RTX 5070": {
+      "stores": {
+        "淘宝": {
+          "price": 7325,
+          "url": "https://rmperday.com/deals?category=gpu",
+          "source": "淘宝展示价"
+        }
+      },
+      "source": "公开网页报价",
+      "updated_at": "2026-12-08T00:00:00Z",
+      "previous_low": 7325
+    },
+    "RTX 5060 Ti": {
+      "stores": {
+        "京东": {
+          "price": 3999,
+          "url": "https://compare.fenxianglife.com/c/xianka.html",
+          "source": "京东历史比较页，8GB型号"
+        },
+        "淘宝": {
+          "price": 6623,
+          "url": "https://rmperday.com/deals?category=gpu",
+          "source": "淘宝展示价，16GB型号"
+        }
+      },
+      "source": "公开网页报价，显存版本不同不可直接对比",
+      "updated_at": "2026-12-08T00:00:00Z",
+      "previous_low": 3999
+    },
+    "RTX 5060": {
+      "stores": {
+        "京东": {
+          "price": 3399,
+          "url": "https://compare.fenxianglife.com/c/xianka.html",
+          "source": "京东30天比较页"
+        }
+      },
+      "source": "公开网页报价",
+      "updated_at": "2026-12-08T00:00:00Z",
+      "previous_low": 3399
+    },
+    "RTX 4090": {
+      "stores": {
+        "淘宝": {
+          "price": 21694,
+          "url": "https://www.sohu.com/a/1099491688_163726",
+          "source": "媒体汇总报价，二手/成色待核"
+        }
+      },
+      "source": "媒体历史报道",
+      "updated_at": "2026-12-08T00:00:00Z",
+      "previous_low": 21694
+    },
+    "RTX 4080 SUPER": {
+      "stores": {
+        "淘宝": {
+          "price": 8900,
+          "url": "https://www.sohu.com/a/1099491688_163726",
+          "source": "媒体汇总报价，二手/成色待核"
+        }
+      },
+      "source": "媒体历史报道",
+      "updated_at": "2026-12-08T00:00:00Z",
+      "previous_low": 8900
+    }
+  },
   "history": {}
 }
