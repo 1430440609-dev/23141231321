@@ -12,7 +12,7 @@ from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data" / "prices.json"
-MODELS = ["RTX 5090","RTX 5080","RTX 5070 Ti","RTX 5070","RTX 5060 Ti","RTX 5060","RTX 4090","RTX 4080 SUPER","RTX 4080","RTX 4070 Ti SUPER","RTX 4070 SUPER","RTX 4070"]
+MODELS = ["RTX 5090","RTX 5080","RTX 5070 Ti","RTX 5070","RTX 5060 Ti","RTX 5060","RTX 4090","RTX 4080 SUPER","RTX 4080","RTX 4070 Ti SUPER","RTX 4070 SUPER","RTX 4070","RTX 4060 Ti","RTX 4060"]
 STORES = {"京东":"京东","淘宝":"淘宝","拼多多":"拼多多"}
 HEADERS={"User-Agent":"Mozilla/5.0 (compatible; GPURadarBot/1.0; +https://github.com/1430440609-dev/23141231321)"}
 def lookup(model, store):
