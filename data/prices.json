@@ -1,82 +1,82 @@
 {
-  "updated_at": "2026-12-09T06:57:02Z",
+  "updated_at": "2026-12-09T07:44:12Z",
   "models": {
     "RTX 5090": {
       "stores": {},
-      "updated_at": "2026-12-09T06:57:02Z",
+      "updated_at": "2026-12-09T07:44:12Z",
       "source": "DuckDuckGo 公共索引",
       "previous_low": 30599
     },
     "RTX 5080": {
       "stores": {},
-      "updated_at": "2026-12-09T06:57:02Z",
+      "updated_at": "2026-12-09T07:44:12Z",
       "source": "DuckDuckGo 公共索引",
       "previous_low": 13199
     },
     "RTX 5070 Ti": {
       "stores": {},
-      "updated_at": "2026-12-09T06:57:02Z",
+      "updated_at": "2026-12-09T07:44:12Z",
       "source": "DuckDuckGo 公共索引",
       "previous_low": 8299
     },
     "RTX 5070": {
       "stores": {},
-      "updated_at": "2026-12-09T06:57:02Z",
+      "updated_at": "2026-12-09T07:44:12Z",
       "source": "DuckDuckGo 公共索引",
       "previous_low": 7325
     },
     "RTX 5060 Ti": {
       "stores": {},
-      "updated_at": "2026-12-09T06:57:02Z",
+      "updated_at": "2026-12-09T07:44:12Z",
       "source": "DuckDuckGo 公共索引",
       "previous_low": 3999
     },
     "RTX 5060": {
       "stores": {},
-      "updated_at": "2026-12-09T06:57:02Z",
+      "updated_at": "2026-12-09T07:44:12Z",
       "source": "DuckDuckGo 公共索引",
       "previous_low": 3399
     },
     "RTX 4090": {
       "stores": {},
-      "updated_at": "2026-12-09T06:57:02Z",
+      "updated_at": "2026-12-09T07:44:12Z",
       "source": "DuckDuckGo 公共索引",
       "previous_low": 21694
     },
     "RTX 4080 SUPER": {
       "stores": {},
-      "updated_at": "2026-12-09T06:57:02Z",
+      "updated_at": "2026-12-09T07:44:12Z",
       "source": "DuckDuckGo 公共索引",
       "previous_low": 8900
     },
     "RTX 4080": {
       "stores": {},
-      "updated_at": "2026-12-09T06:57:02Z",
+      "updated_at": "2026-12-09T07:44:12Z",
       "source": "DuckDuckGo 公共索引"
     },
     "RTX 4070 Ti SUPER": {
       "stores": {},
-      "updated_at": "2026-12-09T06:57:02Z",
+      "updated_at": "2026-12-09T07:44:12Z",
       "source": "DuckDuckGo 公共索引"
     },
     "RTX 4070 SUPER": {
       "stores": {},
-      "updated_at": "2026-12-09T06:57:02Z",
+      "updated_at": "2026-12-09T07:44:12Z",
       "source": "DuckDuckGo 公共索引"
     },
     "RTX 4070": {
       "stores": {},
-      "updated_at": "2026-12-09T06:57:02Z",
+      "updated_at": "2026-12-09T07:44:12Z",
       "source": "DuckDuckGo 公共索引"
     },
     "RTX 4060 Ti": {
       "stores": {},
-      "updated_at": "2026-12-09T06:57:02Z",
+      "updated_at": "2026-12-09T07:44:12Z",
       "source": "DuckDuckGo 公共索引"
     },
     "RTX 4060": {
       "stores": {},
-      "updated_at": "2026-12-09T06:57:02Z",
+      "updated_at": "2026-12-09T07:44:12Z",
       "source": "DuckDuckGo 公共索引"
     }
   },
